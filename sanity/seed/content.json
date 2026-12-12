@@ -1,0 +1,1445 @@
+{
+  "siteSettings": {
+    "siteName": "Zenwoods",
+    "tagline": "Customisable furniture, made to order in Chennai.",
+    "heroLine": "Customisable furniture, made to order in Chennai, in your size, fabric and finish.",
+    "phone": "+91 86107 69277",
+    "whatsappNumber": "+91 86107 69277",
+    "email": "hello@zenwoods.in",
+    "serviceArea": "Serving homes across Chennai",
+    "address": null,
+    "openingHours": null,
+    "socials": [],
+    "primaryCta": {
+      "label": "Chat on WhatsApp"
+    },
+    "nav": ["Collections", "About", "Blogs"],
+    "footer": {
+      "statement": "Customisable furniture, made to order in Chennai.",
+      "links": ["Collections", "About", "Blogs"],
+      "legalLinks": ["Privacy Policy", "Terms of Service", "Cookie Policy"],
+      "areaText": "Serving homes across Chennai",
+      "copyright": "© 2026 Zenwoods. Made to order, made to stay."
+    },
+    "trustBand": [
+      "Thoughtfully Designed",
+      "Made for Your Home",
+      "Personalised by You",
+      "Crafted to Order"
+    ],
+    "enquiryCta": {
+      "eyebrow": "Have a piece in mind?",
+      "heading": "Let's make it fit your home",
+      "body": "Send a photo of your space and the furniture you have in mind. We will reply on WhatsApp with size, fabric and finish options.",
+      "buttonLabel": "Chat on WhatsApp"
+    },
+    "faqIntro": {
+      "heading": "Frequently asked questions",
+      "body": "Clear answers about customising your furniture, delivery across Chennai and how to start your enquiry."
+    },
+    "_notes": "Phone/email appear only in legal page bodies. No socials, address or opening hours anywhere in the design."
+  },
+  "categories": [
+    {
+      "name": "Sofas & Seating",
+      "slug": "sofas-and-seating",
+      "tabLabel": "Sofas & Seating · 4",
+      "mobileTabLabel": "Sofas & Seating · 4",
+      "count": 4,
+      "description": null,
+      "image": {
+        "file": "/images/seed/categories/sofas-and-seating.jpg",
+        "alt": "Cream upholstered armchair with a burgundy throw beside a brass floor lamp and small wooden side table on a jute rug",
+        "figmaNode": "236:4349",
+        "downloaded": true
+      }
+    },
+    {
+      "name": "Tables & Dining",
+      "slug": "tables-and-dining",
+      "tabLabel": "Tables & Dining · 3",
+      "mobileTabLabel": "Tables & Dining · 3",
+      "count": 3,
+      "description": null,
+      "image": {
+        "file": "/images/seed/categories/tables-and-dining.jpg",
+        "alt": "Walnut dining table set with a linen runner, plates and a burgundy jug, with woven-seat wooden chairs",
+        "figmaNode": "236:4350",
+        "downloaded": true
+      }
+    },
+    {
+      "name": "Bedroom Furniture",
+      "slug": "bedroom-furniture",
+      "tabLabel": "Bedroom Furniture · 2",
+      "mobileTabLabel": "Bedroom · 2",
+      "count": 2,
+      "description": null,
+      "image": {
+        "file": "/images/seed/categories/bedroom-furniture.jpg",
+        "alt": "Low walnut bed with linen bedding and a burgundy throw, next to a wooden nightstand with a lamp",
+        "figmaNode": "236:4351",
+        "downloaded": true
+      }
+    },
+    {
+      "name": "Storage & Cabinets",
+      "slug": "storage-and-cabinets",
+      "tabLabel": "Storage & Cabinets · 3",
+      "mobileTabLabel": "Storage · 3",
+      "count": 3,
+      "description": null,
+      "image": {
+        "file": "/images/seed/categories/storage-and-cabinets.jpg",
+        "alt": "Long walnut sideboard with cane-panel doors, topped with vases, an olive branch and framed art",
+        "figmaNode": "236:4352",
+        "downloaded": true
+      }
+    }
+  ],
+  "products": [
+    {
+      "name": "Arlo three-seater sofa",
+      "slug": "arlo-three-seater-sofa",
+      "category": "sofas-and-seating",
+      "categoryInferred": false,
+      "subtitle": "Your length, your linen",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/arlo-three-seater-sofa-01.jpg",
+        "alt": "Three-seater sofa with oatmeal linen cushions on a solid walnut frame with flat wooden arms, on a plain studio background",
+        "figmaNode": "359:1602",
+        "downloaded": true
+      },
+      "description": "A low, generous sofa on a solid walnut frame, made to your length, fabric and finish.",
+      "sizeOptions": [
+        {
+          "label": "2-seater",
+          "dimensions": null
+        },
+        {
+          "label": "3-seater",
+          "dimensions": "210 × 90 × 78 cm (W × D × H)",
+          "default": true
+        },
+        {
+          "label": "4-seater",
+          "dimensions": null
+        },
+        {
+          "label": "Custom",
+          "dimensions": null
+        }
+      ],
+      "fabricOptions": [
+        {
+          "name": "Oatmeal linen",
+          "hex": "#dccfb2",
+          "default": true
+        },
+        {
+          "name": "Ivory weave",
+          "hex": "#efe6d6",
+          "nameFrom": "Edit choices popover 393:7652"
+        },
+        {
+          "name": "Olive velvet",
+          "hex": "#74733f",
+          "nameFrom": "Edit choices popover 393:7652"
+        },
+        {
+          "name": "Terracotta bouclé",
+          "hex": "#b4552e",
+          "nameFrom": "Edit choices popover 393:7652"
+        },
+        {
+          "name": "Wine velvet",
+          "hex": "#561c1f",
+          "nameFrom": "Edit choices popover 393:7652"
+        }
+      ],
+      "finishOptions": [
+        {
+          "name": "Natural",
+          "hex": "#d9967a",
+          "nameInferred": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#6f5e58",
+          "default": true
+        },
+        {
+          "name": "Smoked",
+          "hex": "#4e3a37",
+          "nameInferred": true
+        },
+        {
+          "name": "Ebonised",
+          "hex": "#3a1416",
+          "nameInferred": true
+        }
+      ],
+      "specs": [
+        {
+          "label": "Frame",
+          "value": "Solid wood"
+        },
+        {
+          "label": "Upholstery",
+          "value": "From our fabric library"
+        },
+        {
+          "label": "Wood finish",
+          "value": "Natural, walnut, smoked or ebonised"
+        },
+        {
+          "label": "Dimensions",
+          "value": "210 × 90 × 78 cm (W × D × H)"
+        },
+        {
+          "label": "Seat height",
+          "value": "44 cm"
+        },
+        {
+          "label": "Lead time",
+          "value": "6–8 weeks"
+        }
+      ],
+      "leadTime": "6–8 weeks",
+      "pairsWith": [
+        "oro-lounge-armchair",
+        "pell-round-coffee-table",
+        "toma-upholstered-bench",
+        "wren-open-bookshelf"
+      ],
+      "faqs": [
+        {
+          "question": "What can I customise?",
+          "answer": "Most pieces can be adapted in size, upholstery, colour and wood finish, along with selected design details. What is possible depends on the piece, and we confirm the options with you on WhatsApp."
+        },
+        {
+          "question": "Do you deliver across Chennai?",
+          "answer": "Yes. We deliver and place every piece ourselves, anywhere in Chennai. Delivery is included in your quote.",
+          "answerDraft": true
+        },
+        {
+          "question": "How long does a made-to-order piece take?",
+          "answer": "Most pieces take 6–8 weeks from the day you confirm your size, fabric and finish. We give you a date before we start.",
+          "answerDraft": true
+        },
+        {
+          "question": "Can I see fabric and finish options first?",
+          "answer": "Yes. We send photos of fabric and finish samples on WhatsApp, and can bring swatches to your home in Chennai.",
+          "answerDraft": true
+        },
+        {
+          "question": "How do I start my enquiry?",
+          "answer": "Save the pieces you like and send them to us on WhatsApp, or simply message us. We reply within a working day.",
+          "answerDraft": true
+        }
+      ],
+      "_missing": ["dimensions for 2-seater, 4-seater, custom", "answers for 4 of 5 FAQs"],
+      "pageTitle": "Arlo",
+      "pageSubtitle": "Three-seater sofa",
+      "eyebrow": "Made in Chennai",
+      "breadcrumb": ["Collections", "Sofas & Seating"],
+      "badges": ["Chennai delivery", "Drawing first"],
+      "specsMobile": [
+        {
+          "label": "Frame",
+          "value": "Solid walnut, hand-oiled"
+        },
+        {
+          "label": "Upholstery",
+          "value": "Removable covers, your fabric"
+        },
+        {
+          "label": "Sizes",
+          "value": "2, 3, 4-seater or custom length"
+        },
+        {
+          "label": "Made in",
+          "value": "Our Chennai workshop"
+        },
+        {
+          "label": "Lead time",
+          "value": "6–8 weeks after drawing approval"
+        }
+      ],
+      "leadTimeMobile": "6–8 weeks after drawing approval",
+      "detailsSection": {
+        "eyebrow": "Custom-made furniture",
+        "heading": "Made to last, made to fit",
+        "panels": [
+          {
+            "caption": "Oatmeal linen, up close",
+            "image": {
+              "file": "/images/seed/products/arlo-three-seater-sofa-detail-linen.jpg",
+              "alt": "Close-up of oatmeal linen upholstery texture",
+              "figmaNode": "355:20633",
+              "downloaded": true
+            }
+          },
+          {
+            "caption": "Solid walnut, hand-oiled",
+            "image": {
+              "file": "/images/seed/products/arlo-three-seater-sofa-detail-walnut.jpg",
+              "alt": "Close-up of hand-oiled solid walnut grain",
+              "figmaNode": "355:20636",
+              "downloaded": true
+            }
+          },
+          {
+            "caption": "Arm and cushion detail",
+            "image": {
+              "file": "/images/seed/products/arlo-three-seater-sofa-detail-arm.jpg",
+              "alt": "Detail of the sofa's wooden arm meeting the seat cushion",
+              "figmaNode": "355:20639",
+              "downloaded": true
+            }
+          }
+        ]
+      },
+      "pairsWithHeading": "Pairs well with Arlo",
+      "pairsWithCta": "VIEW all furniture",
+      "ctas": {
+        "desktop": ["Add to CART", "Enquire on WhatsApp"],
+        "mobile": ["Enquire on WhatsApp", "Add to enquiry list"],
+        "mobileNote": "Free to enquire. No payment or commitment."
+      },
+      "faqsNote": "Product page FAQ block is identical to the general FAQ (same 5 questions, only the first answer shown).",
+      "deliveryNote": "Chennai delivery",
+      "warrantyNote": "Frames are covered for 2 years against manufacturing faults. (from Terms of Service, not shown on product page)",
+      "gallery": [
+        {
+          "file": "/images/seed/products/arlo-three-seater-sofa-01.jpg",
+          "alt": "Arlo three-seater sofa in oatmeal linen on a walnut base",
+          "figmaNode": "355:20403",
+          "downloaded": true,
+          "note": "desktop 'Panel / Studio'; mobile 417:890"
+        },
+        {
+          "file": "/images/seed/products/arlo-three-seater-sofa-02.jpg",
+          "alt": "Arlo sofa in a sunlit living room",
+          "figmaNode": "355:20411",
+          "downloaded": true,
+          "note": "desktop 'Panel / Lifestyle'; mobile 417:891"
+        },
+        {
+          "file": "/images/seed/products/arlo-three-seater-sofa-03.jpg",
+          "alt": "Close-up of the Arlo's linen upholstery",
+          "figmaNode": "417:892",
+          "downloaded": true,
+          "note": "mobile only"
+        },
+        {
+          "file": "/images/seed/products/arlo-three-seater-sofa-04.jpg",
+          "alt": "Close-up of the Arlo's walnut base and joinery",
+          "figmaNode": "417:893",
+          "downloaded": true,
+          "note": "mobile only"
+        },
+        {
+          "file": "/images/seed/products/arlo-three-seater-sofa-05.jpg",
+          "alt": "Close-up of the Arlo's rounded arm",
+          "figmaNode": "417:894",
+          "downloaded": true,
+          "note": "mobile only"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "name": "Oro lounge armchair",
+      "slug": "oro-lounge-armchair",
+      "category": "sofas-and-seating",
+      "categoryInferred": true,
+      "subtitle": "Choose fabric & colour",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/oro-lounge-armchair-01.jpg",
+        "alt": "Rounded lounge armchair in rust-orange bouclé on tapered walnut legs",
+        "figmaNode": "359:1608",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 2
+    },
+    {
+      "name": "Mira oval dining table",
+      "slug": "mira-oval-dining-table",
+      "category": "tables-and-dining",
+      "categoryInferred": true,
+      "subtitle": "Sized to your dining room",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/mira-oval-dining-table-01.jpg",
+        "alt": "Oval solid walnut dining table on four tapered legs",
+        "figmaNode": "359:1614",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 3
+    },
+    {
+      "name": "Sora upholstered bed",
+      "slug": "sora-upholstered-bed",
+      "category": "bedroom-furniture",
+      "categoryInferred": true,
+      "subtitle": "Headboard height & fabric",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/sora-upholstered-bed-01.jpg",
+        "alt": "Bed with a rounded cream upholstered headboard on a low walnut frame, made up with white and beige linen",
+        "figmaNode": "359:1620",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 4
+    },
+    {
+      "name": "Lune cane sideboard",
+      "slug": "lune-cane-sideboard",
+      "category": "storage-and-cabinets",
+      "categoryInferred": true,
+      "subtitle": "Width & wood finish to suit",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/lune-cane-sideboard-01.jpg",
+        "alt": "Long walnut sideboard with four cane-panel doors on slim legs",
+        "figmaNode": "359:1627",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 5
+    },
+    {
+      "name": "Ilo dining chair",
+      "slug": "ilo-dining-chair",
+      "category": "sofas-and-seating",
+      "categoryInferred": true,
+      "subtitle": "Seat fabric & wood finish",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/ilo-dining-chair-01.jpg",
+        "alt": "Walnut dining chair with a curved backrest and an olive-green upholstered seat",
+        "figmaNode": "359:1633",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 6
+    },
+    {
+      "name": "Pell round coffee table",
+      "slug": "pell-round-coffee-table",
+      "category": "tables-and-dining",
+      "categoryInferred": true,
+      "subtitle": "Diameter & finish to suit",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/pell-round-coffee-table-01.jpg",
+        "alt": "Low round walnut coffee table on a thick cylindrical pedestal base",
+        "figmaNode": "359:1639",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 7
+    },
+    {
+      "name": "Hale nightstand",
+      "slug": "hale-nightstand",
+      "category": "bedroom-furniture",
+      "categoryInferred": true,
+      "subtitle": "Height & wood finish",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/hale-nightstand-01.jpg",
+        "alt": "Walnut nightstand with a top drawer and an open shelf below",
+        "figmaNode": "359:1645",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 8
+    },
+    {
+      "name": "Wren open bookshelf",
+      "slug": "wren-open-bookshelf",
+      "category": "storage-and-cabinets",
+      "categoryInferred": true,
+      "subtitle": "Height & shelves to fit",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/wren-open-bookshelf-01.jpg",
+        "alt": "Tall open walnut bookshelf with five shelves holding books, vases and a small plant",
+        "figmaNode": "359:1652",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 9
+    },
+    {
+      "name": "Toma upholstered bench",
+      "slug": "toma-upholstered-bench",
+      "category": "sofas-and-seating",
+      "categoryInferred": true,
+      "subtitle": "Length & cushion fabric",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/toma-upholstered-bench-01.jpg",
+        "alt": "Walnut bench with a rust-orange upholstered cushion seat",
+        "figmaNode": "359:1658",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 10
+    },
+    {
+      "name": "Esra console table",
+      "slug": "esra-console-table",
+      "category": "tables-and-dining",
+      "categoryInferred": true,
+      "subtitle": "Length & wood finish",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/esra-console-table-01.jpg",
+        "alt": "Slim walnut console table with a lower shelf on tapered legs",
+        "figmaNode": "359:1664",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 11
+    },
+    {
+      "name": "Vela cane wardrobe",
+      "slug": "vela-cane-wardrobe",
+      "category": "storage-and-cabinets",
+      "categoryInferred": true,
+      "subtitle": "Width & door panels",
+      "badge": null,
+      "cardImage": {
+        "file": "/images/seed/products/vela-cane-wardrobe-01.jpg",
+        "alt": "Tall two-door walnut wardrobe with cane-panel doors on slim legs",
+        "figmaNode": "359:1670",
+        "downloaded": true
+      },
+      "description": null,
+      "sizeOptions": null,
+      "fabricOptions": null,
+      "finishOptions": null,
+      "specs": null,
+      "leadTime": null,
+      "pairsWith": null,
+      "faqs": null,
+      "_missing": [
+        "description",
+        "sizeOptions",
+        "fabricOptions",
+        "finishOptions",
+        "specs",
+        "leadTime",
+        "pairsWith",
+        "faqs",
+        "gallery"
+      ],
+      "order": 12
+    }
+  ],
+  "posts": [
+    {
+      "title": "How a sofa frame comes together",
+      "slug": "how-a-sofa-frame-comes-together",
+      "category": "Inside the workshop",
+      "excerpt": "From timber to upholstery, a look at the steps behind every Zenwoods sofa, and the details you can choose along the way.",
+      "date": "2026-12-02",
+      "readTime": null,
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/how-a-sofa-frame-comes-together.jpg",
+        "alt": "A wooden sofa frame being built in the workshop",
+        "figmaNode": "355:22948",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "featured": true,
+      "_note": "Featured hero on the blog listing; not one of the 6 grid cards.",
+      "dateSample": true
+    },
+    {
+      "title": "How to measure your room for a custom sofa",
+      "slug": "how-to-measure-your-room-for-a-custom-sofa",
+      "category": "Guides",
+      "excerpt": "A simple way to measure walls, doorways and walkways before you choose your size.",
+      "date": "2026-11-14",
+      "readTime": "5 min",
+      "author": "The Zenwoods team",
+      "heroImage": {
+        "file": "/images/seed/posts/how-to-measure-your-room-for-a-custom-sofa.jpg",
+        "alt": "Room being measured for a custom sofa",
+        "figmaNode": "355:22964",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": [
+        {
+          "type": "lede",
+          "text": "A custom sofa only works if it fits: the wall, the doorway and the way you move around it. Here is a simple, five-minute way to measure your room before you choose your size."
+        },
+        {
+          "type": "h2",
+          "id": "what-youll-need",
+          "text": "What you’ll need"
+        },
+        {
+          "type": "p",
+          "text": "A tape measure, a roll of masking tape, your phone camera and somewhere to note the numbers. That is all."
+        },
+        {
+          "type": "h2",
+          "id": "step-1-measure-the-wall",
+          "text": "Step 1: Measure the wall"
+        },
+        {
+          "type": "p",
+          "text": "Measure the full width of the wall where the sofa will sit. Note anything that limits it: windows, switches, sockets, AC units or a door that swings inward. Write down the clear width you actually have."
+        },
+        {
+          "type": "h2",
+          "id": "step-2-check-the-walkway",
+          "text": "Step 2: Check the walkway"
+        },
+        {
+          "type": "p",
+          "text": "Leave room to walk comfortably in front of the sofa and around it. Measure from the wall to the coffee table or the nearest furniture, so you know how deep the sofa can be."
+        },
+        {
+          "type": "h2",
+          "id": "step-3-measure-doorways-and-lifts",
+          "text": "Step 3: Measure doorways and lifts"
+        },
+        {
+          "type": "image",
+          "image": {
+            "file": "/images/seed/posts/how-to-measure-your-room-for-a-custom-sofa-doorway.jpg",
+            "alt": "Measuring the width of a doorway with a tape measure",
+            "figmaNode": "355:23778",
+            "downloaded": true,
+            "note": "inline image; not yet viewed"
+          },
+          "caption": "Measure the width and height of every doorway the sofa will pass through."
+        },
+        {
+          "type": "p",
+          "text": "Measure the width and height of every door, lift and staircase turn between the entrance and the room. If any opening is tight, tell us. We can plan the build around it."
+        },
+        {
+          "type": "h2",
+          "id": "step-4-tape-the-footprint-on-the-floor",
+          "text": "Step 4: Tape the footprint on the floor"
+        },
+        {
+          "type": "image",
+          "image": {
+            "file": "/images/seed/posts/how-to-measure-your-room-for-a-custom-sofa-tape-footprint.jpg",
+            "alt": "Masking tape outlining a sofa's footprint on a floor",
+            "figmaNode": "355:23785",
+            "downloaded": true,
+            "note": "inline image; not yet viewed"
+          },
+          "caption": "Taping the footprint shows how much floor the sofa will really take up."
+        },
+        {
+          "type": "p",
+          "text": "Use masking tape to mark the sofa’s width and depth on the floor. Live with it for a day. Walk around it, open doors, sit nearby. It is the easiest way to feel the size before it is made."
+        },
+        {
+          "type": "h2",
+          "id": "share-your-measurements-with-us",
+          "text": "Share your measurements with us"
+        },
+        {
+          "type": "cta",
+          "heading": "Ready to size your sofa?",
+          "text": "Send your measurements and a photo of the room. We will suggest the right length and depth.",
+          "buttonLabel": "Chat on WhatsApp"
+        },
+        {
+          "type": "p",
+          "text": "Start from a design you like, such as the Arlo or the Toma bench, and we will adapt the size to your room."
+        }
+      ],
+      "dateDisplay": "14 November 2026",
+      "updated": "2026-11-28",
+      "updatedDisplay": "28 November 2026",
+      "tags": ["Guides", "Sofas", "Measuring", "Custom furniture"],
+      "metaCategories": ["Guides", "Sofas"],
+      "breadcrumb": ["Home", "Blogs", "Guides"],
+      "heroImagePostPage": {
+        "file": "/images/seed/posts/how-to-measure-your-room-for-a-custom-sofa-hero.jpg",
+        "alt": "Living room with a sofa, ready to be measured",
+        "figmaNode": "355:23738",
+        "downloaded": true,
+        "note": "post page hero 1312×560; may be a different crop/image from the card"
+      },
+      "tableOfContents": [
+        "What you’ll need",
+        "Step 1: Measure the wall",
+        "Step 2: Check the walkway",
+        "Step 3: Measure doorways and lifts",
+        "Step 4: Tape the footprint on the floor",
+        "Share your measurements with us",
+        "FAQs"
+      ],
+      "keyTakeaways": [
+        "Measure the wall, the walkway and every doorway on the way in.",
+        "Mark the sofa’s footprint on the floor with tape before you decide.",
+        "Share the numbers and a photo with us on WhatsApp. We will check the fit."
+      ],
+      "faqs": [
+        {
+          "question": "What if my wall is narrower than your standard sizes?",
+          "answer": "Most of our sofas can be made shorter or longer. Share your measurement and we will suggest the right length."
+        },
+        {
+          "question": "Do I need to measure the lift?",
+          "answer": "If the sofa has to go up in a lift, yes: measure the door width, the inside depth and the height. Stairs need the turn width too.",
+          "answerDraft": true
+        },
+        {
+          "question": "Can you measure for me?",
+          "answer": "Yes. Within Chennai we can visit to measure before you confirm your order. Ask us on WhatsApp.",
+          "answerDraft": true
+        }
+      ],
+      "piecesMentioned": ["arlo-three-seater-sofa", "toma-upholstered-bench"],
+      "piecesMentionedNote": "Hidden on desktop, visible on mobile.",
+      "share": ["WhatsApp", "Copy link"],
+      "relatedPosts": [
+        "choosing-the-right-dining-table-size",
+        "linen-or-boucle-choosing-upholstery-for-chennai-homes",
+        "caring-for-solid-wood-in-chennais-humidity"
+      ],
+      "_dateNote": "Figma shows published 28 Nov and updated 14 Nov; swapped so updated is after published."
+    },
+    {
+      "title": "Linen or bouclé? Choosing upholstery for Chennai homes",
+      "slug": "linen-or-boucle-choosing-upholstery-for-chennai-homes",
+      "category": "Materials & care",
+      "excerpt": "How each fabric feels, wears and handles heat, humidity and everyday life.",
+      "date": "2026-11-02",
+      "readTime": "6 min",
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/linen-or-boucle-choosing-upholstery-for-chennai-homes.jpg",
+        "alt": "Linen and bouclé upholstery fabrics side by side",
+        "figmaNode": "355:22970",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "dateDisplay": "2 November 2026",
+      "cardExcerptShort": "How each fabric feels, wears and handles heat and humidity."
+    },
+    {
+      "title": "Caring for solid wood in Chennai’s humidity",
+      "slug": "caring-for-solid-wood-in-chennais-humidity",
+      "category": "Materials & care",
+      "excerpt": "Simple habits that keep wooden furniture stable, clean and looking its best.",
+      "date": "2026-11-02",
+      "readTime": "4 min",
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/caring-for-solid-wood-in-chennais-humidity.jpg",
+        "alt": "Solid wood furniture being cared for in a humid climate",
+        "figmaNode": "355:22976",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "dateDisplay": "2 November 2026",
+      "cardExcerptShort": "Simple habits that keep wooden furniture stable and clean."
+    },
+    {
+      "title": "The table that came back",
+      "slug": "the-table-that-came-back",
+      "category": "Homes & stories",
+      "excerpt": "A handcrafted table, a son’s restoration and the decades in between.",
+      "date": "2026-10-20",
+      "readTime": null,
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/the-table-that-came-back.jpg",
+        "alt": "A restored handcrafted wooden table in a family home",
+        "figmaNode": "355:22983",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "dateSample": true
+    },
+    {
+      "title": "Choosing the right dining table size",
+      "slug": "choosing-the-right-dining-table-size",
+      "category": "Guides",
+      "excerpt": "Seats, clearances and shapes, so your table fits the room and the people.",
+      "date": "2026-11-02",
+      "readTime": "5 min",
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/choosing-the-right-dining-table-size.jpg",
+        "alt": "Dining table and chairs sized to a room",
+        "figmaNode": "355:22989",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "dateDisplay": "2 November 2026",
+      "cardExcerptShort": "Seats, clearances and shapes, so your table fits the room."
+    },
+    {
+      "title": "Where our wood comes from",
+      "slug": "where-our-wood-comes-from",
+      "category": "Inside the workshop",
+      "excerpt": "How we choose and season the timber that goes into each piece.",
+      "date": "2026-10-06",
+      "readTime": null,
+      "author": null,
+      "heroImage": {
+        "file": "/images/seed/posts/where-our-wood-comes-from.jpg",
+        "alt": "Seasoned timber stacked in the workshop",
+        "figmaNode": "355:22995",
+        "downloaded": true,
+        "note": "image not yet viewed; alt is a placeholder from the title"
+      },
+      "body": null,
+      "dateSample": true
+    }
+  ],
+  "blog": {
+    "listingHeading": "Blogs & articles",
+    "latestEyebrow": "From the blogs",
+    "latestHeading": "Latest guides and stories",
+    "filters": ["All", "Guides", "Materials & care", "Inside the workshop", "Homes & stories"]
+  },
+  "faqs": [
+    {
+      "question": "What can I customise?",
+      "answer": "Most pieces can be adapted in size, upholstery, colour and wood finish, along with selected design details. What is possible depends on the piece, and we confirm the options with you on WhatsApp.",
+      "order": 1,
+      "scope": "general"
+    },
+    {
+      "question": "Do you deliver across Chennai?",
+      "answer": "Yes. We deliver and place every piece ourselves, anywhere in Chennai. Delivery is included in your quote.",
+      "order": 2,
+      "scope": "general",
+      "answerDraft": true
+    },
+    {
+      "question": "How long does a made-to-order piece take?",
+      "answer": "Most pieces take 6–8 weeks from the day you confirm your size, fabric and finish. We give you a date before we start.",
+      "order": 3,
+      "scope": "general",
+      "answerDraft": true
+    },
+    {
+      "question": "Can I see fabric and finish options first?",
+      "answer": "Yes. We send photos of fabric and finish samples on WhatsApp, and can bring swatches to your home in Chennai.",
+      "order": 4,
+      "scope": "general",
+      "answerDraft": true
+    },
+    {
+      "question": "How do I start my enquiry?",
+      "answer": "Save the pieces you like and send them to us on WhatsApp, or simply message us. We reply within a working day.",
+      "order": 5,
+      "scope": "general",
+      "answerDraft": true
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Our living room is long and narrow, and nothing off the shelf fit. Zenwoods made the Arlo 20 cm shorter in the linen we chose, and it now looks like it was built with the house.",
+      "name": "Ananya R.",
+      "location": "Anna Nagar, Chennai",
+      "piece": "Arlo sofa, custom length",
+      "pieceSlug": "arlo-three-seater-sofa",
+      "rating": 5,
+      "sectionHeading": "Real homes",
+      "stampLabel": ["MADE TO ORDER", "Nº 001 · ARLO"],
+      "image": {
+        "file": "/images/seed/testimonials/ananya-r-arlo.jpg",
+        "alt": "Cosy living room with a walnut-framed sofa in cream upholstery, a marble side table and plants by a window",
+        "figmaNode": "271:1112",
+        "downloaded": true
+      },
+      "avatar": {
+        "file": "/images/seed/testimonials/ananya-r-avatar.jpg",
+        "alt": "Customer avatar",
+        "figmaNode": "271:1133",
+        "downloaded": true
+      }
+    },
+    {
+      "quote": "We wanted a dining table that seats six but still leaves room to walk around. They narrowed the Mira by 15 cm and sent a drawing before starting. Every Sunday lunch happens around it now.",
+      "name": "Karthik S.",
+      "location": "Adyar, Chennai",
+      "piece": "Mira dining table, narrower top",
+      "pieceSlug": "mira-oval-dining-table",
+      "rating": 5,
+      "image": {
+        "file": "/images/seed/testimonials/karthik-s-room.jpg",
+        "alt": "Sunlit dining room with a walnut oval table, six cane-back chairs and a linen runner",
+        "generated": "Figma AI (page 'Generated · Testimonials')",
+        "downloaded": true
+      },
+      "avatar": {
+        "file": "/images/seed/testimonials/karthik-s-avatar.jpg",
+        "alt": "Customer avatar",
+        "generated": "Figma AI",
+        "downloaded": true
+      },
+      "_note": "Dummy review for layout. Replace before launch."
+    },
+    {
+      "quote": "The headboard height and the linen shade were exactly what we asked for. Delivery was on the day they promised, and the team set it up and cleared the packing.",
+      "name": "Meera & Rohan",
+      "location": "Besant Nagar, Chennai",
+      "piece": "Sora bed, taller headboard",
+      "pieceSlug": "sora-upholstered-bed",
+      "rating": 5,
+      "image": {
+        "file": "/images/seed/testimonials/meera-and-rohan-room.jpg",
+        "alt": "Calm bedroom with an oatmeal linen headboard on a walnut base and a rust throw",
+        "generated": "Figma AI (page 'Generated · Testimonials')",
+        "downloaded": true
+      },
+      "avatar": {
+        "file": "/images/seed/testimonials/meera-and-rohan-avatar.jpg",
+        "alt": "Customer avatar",
+        "generated": "Figma AI",
+        "downloaded": true
+      },
+      "_note": "Dummy review for layout. Replace before launch."
+    },
+    {
+      "quote": "I sent a photo of my wall and they suggested a longer Lune with four cane doors instead of three. It fills the space perfectly and the finish matches our old teak chairs.",
+      "name": "Farah K.",
+      "location": "Nungambakkam, Chennai",
+      "piece": "Lune sideboard, four doors",
+      "pieceSlug": "lune-cane-sideboard",
+      "rating": 5,
+      "image": {
+        "file": "/images/seed/testimonials/farah-k-room.jpg",
+        "alt": "Walnut sideboard with cane doors below an arched mirror against an olive wall",
+        "generated": "Figma AI (page 'Generated · Testimonials')",
+        "downloaded": true
+      },
+      "avatar": {
+        "file": "/images/seed/testimonials/farah-k-avatar.jpg",
+        "alt": "Customer avatar",
+        "generated": "Figma AI",
+        "downloaded": true
+      },
+      "_note": "Dummy review for layout. Replace before launch."
+    },
+    {
+      "quote": "Our study alcove is an odd size, so nothing ready-made fitted. The Wren was built to the centimetre and the shelves are solid enough for my heaviest books.",
+      "name": "Vikram P.",
+      "location": "Velachery, Chennai",
+      "piece": "Wren bookshelf, built to the alcove",
+      "pieceSlug": "wren-open-bookshelf",
+      "rating": 5,
+      "image": {
+        "file": "/images/seed/testimonials/vikram-p-room.jpg",
+        "alt": "Walnut open bookshelf fitted into a study alcove beside a linen armchair",
+        "generated": "Figma AI (page 'Generated · Testimonials')",
+        "downloaded": true
+      },
+      "avatar": {
+        "file": "/images/seed/testimonials/vikram-p-avatar.jpg",
+        "alt": "Customer avatar",
+        "generated": "Figma AI",
+        "downloaded": true
+      },
+      "_note": "Dummy review for layout. Replace before launch."
+    }
+  ],
+  "legalPages": [
+    {
+      "title": "Privacy Policy",
+      "slug": "privacy-policy",
+      "lastUpdated": "2026-12-01",
+      "lastUpdatedDisplay": "Last updated 1 December 2026",
+      "breadcrumb": ["Home", "Privacy Policy"],
+      "templateNote": "Template copy. Replace with text reviewed by your legal adviser before launch.",
+      "tableOfContents": [
+        "Information we collect",
+        "How we use your information",
+        "WhatsApp enquiries",
+        "Sharing your information",
+        "How long we keep it",
+        "Your choices and rights",
+        "Contact us"
+      ],
+      "body": [
+        {
+          "type": "lede",
+          "text": "This privacy policy explains how Zenwoods (“we”, “us”) handles your personal information when you use our website or contact us on WhatsApp."
+        },
+        {
+          "type": "h2",
+          "text": "1. Information we collect"
+        },
+        {
+          "type": "p",
+          "text": "We only collect what we need to answer your enquiry and make your furniture."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Your name and email address, when you send an enquiry",
+            "Your WhatsApp number and the messages you send us",
+            "Room sizes, photos and notes you choose to share"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. How we use your information"
+        },
+        {
+          "type": "p",
+          "text": "We use your details to reply to you, prepare drawings and quotes, and deliver your order."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "To answer questions and send design options",
+            "To confirm sizes, fabrics and finishes before we build",
+            "To arrange delivery and after-care"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "3. WhatsApp enquiries"
+        },
+        {
+          "type": "p",
+          "text": "When you tap a WhatsApp button, your message is sent through WhatsApp, which is run by Meta. Their privacy policy covers how WhatsApp handles messages. We keep your chat only for as long as we need it for your order."
+        },
+        {
+          "type": "h2",
+          "text": "4. Sharing your information"
+        },
+        {
+          "type": "p",
+          "text": "We do not sell your information. We share it only with people who help us complete your order, such as our delivery partners, and only the details they need."
+        },
+        {
+          "type": "h2",
+          "text": "5. How long we keep it"
+        },
+        {
+          "type": "p",
+          "text": "We keep enquiry details for up to 24 months, and order records for as long as the law requires for accounts and warranty. After that we delete them."
+        },
+        {
+          "type": "h2",
+          "text": "6. Your choices and rights"
+        },
+        {
+          "type": "p",
+          "text": "You can ask us to show, correct or delete the information we hold about you at any time. You can also ask us to stop contacting you."
+        },
+        {
+          "type": "h2",
+          "text": "7. Contact us"
+        },
+        {
+          "type": "p",
+          "text": "For anything about your information, email hello@zenwoods.in or message us on WhatsApp at +91 86107 69277."
+        },
+        {
+          "type": "callout",
+          "heading": "Questions about this policy?",
+          "text": "Email hello@zenwoods.in or message us on WhatsApp.",
+          "buttonLabel": "Chat on WhatsApp"
+        }
+      ]
+    },
+    {
+      "title": "Terms of Service",
+      "slug": "terms-of-service",
+      "lastUpdated": "2026-12-01",
+      "lastUpdatedDisplay": "Last updated 1 December 2026",
+      "breadcrumb": ["Home", "Terms of Service"],
+      "templateNote": "Template copy. Replace with text reviewed by your legal adviser before launch.",
+      "tableOfContents": [
+        "About these terms",
+        "Our designs and made-to-order pieces",
+        "Enquiries and confirmations",
+        "Delivery across Chennai",
+        "Care and warranty",
+        "Limitation of liability",
+        "Contact us"
+      ],
+      "body": [
+        {
+          "type": "lede",
+          "text": "This terms of service explains how Zenwoods (“we”, “us”) handles enquiries and orders when you use our website or contact us on WhatsApp."
+        },
+        {
+          "type": "h2",
+          "text": "1. About these terms"
+        },
+        {
+          "type": "p",
+          "text": "These terms apply when you use our website or order furniture from Zenwoods. By placing an order, you agree to them."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Zenwoods is based in Chennai, Tamil Nadu",
+            "We may update these terms; the date above shows the latest version",
+            "If anything is unclear, ask us before you order"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Our designs and made-to-order pieces"
+        },
+        {
+          "type": "p",
+          "text": "Every piece is made to order. Photos show our standard designs; your piece will follow the drawing you approve."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Wood grain and fabric shade vary naturally from piece to piece",
+            "Small differences from photos are not defects",
+            "Custom sizes follow the approved drawing exactly"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "3. Enquiries and confirmations"
+        },
+        {
+          "type": "p",
+          "text": "An enquiry is not an order. Your order is confirmed only when you approve the final drawing and we confirm it in writing on WhatsApp or email."
+        },
+        {
+          "type": "h2",
+          "text": "4. Delivery across Chennai"
+        },
+        {
+          "type": "p",
+          "text": "We deliver across Chennai. We agree a delivery date with you once your piece is ready, usually 6–8 weeks after drawing approval. Please make sure doors, lifts and stairs can fit the piece."
+        },
+        {
+          "type": "h2",
+          "text": "5. Care and warranty"
+        },
+        {
+          "type": "p",
+          "text": "Frames are covered for 2 years against manufacturing faults. Care notes come with every piece. Normal wear, misuse and sun damage are not covered."
+        },
+        {
+          "type": "h2",
+          "text": "6. Limitation of liability"
+        },
+        {
+          "type": "p",
+          "text": "We are responsible for the furniture we make. We are not responsible for losses that we could not reasonably foresee, or for delays caused by events outside our control."
+        },
+        {
+          "type": "h2",
+          "text": "7. Contact us"
+        },
+        {
+          "type": "p",
+          "text": "For questions about these terms, email hello@zenwoods.in or message us on WhatsApp at +91 86107 69277."
+        },
+        {
+          "type": "callout",
+          "heading": "Questions about this policy?",
+          "text": "Email hello@zenwoods.in or message us on WhatsApp.",
+          "buttonLabel": "Chat on WhatsApp"
+        }
+      ]
+    },
+    {
+      "title": "Cookie Policy",
+      "slug": "cookie-policy",
+      "lastUpdated": "2026-12-01",
+      "lastUpdatedDisplay": "Last updated 1 December 2026",
+      "breadcrumb": ["Home", "Cookie Policy"],
+      "templateNote": "Template copy. Replace with text reviewed by your legal adviser before launch.",
+      "tableOfContents": [
+        "What cookies are",
+        "Cookies we use",
+        "Analytics",
+        "Managing cookies",
+        "Changes to this policy",
+        "Contact us"
+      ],
+      "body": [
+        {
+          "type": "lede",
+          "text": "This cookie policy explains how Zenwoods (“we”, “us”) handles cookies and similar tools when you use our website or contact us on WhatsApp."
+        },
+        {
+          "type": "h2",
+          "text": "1. What cookies are"
+        },
+        {
+          "type": "p",
+          "text": "Cookies are small text files a website saves in your browser. They help the site work and tell us how it is used."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Some are needed for the site to work",
+            "Some remember your saved pieces",
+            "Some measure visits, only with your consent"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Cookies we use"
+        },
+        {
+          "type": "p",
+          "text": "We use a small number of cookies, grouped by purpose."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Essential: keep the site secure and working",
+            "Preferences: remember your saved pieces and enquiry list",
+            "Analytics: count visits and popular pages"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "3. Analytics"
+        },
+        {
+          "type": "p",
+          "text": "We use Google Analytics to understand which pages are useful. It only runs if you accept analytics cookies, and it does not tell us who you are."
+        },
+        {
+          "type": "h2",
+          "text": "4. Managing cookies"
+        },
+        {
+          "type": "p",
+          "text": "You can accept or decline analytics cookies in the banner, and change your choice at any time from the footer link. You can also clear cookies in your browser settings."
+        },
+        {
+          "type": "h2",
+          "text": "5. Changes to this policy"
+        },
+        {
+          "type": "p",
+          "text": "If we change the cookies we use, we will update this page and the date above."
+        },
+        {
+          "type": "h2",
+          "text": "6. Contact us"
+        },
+        {
+          "type": "p",
+          "text": "For questions about cookies, email hello@zenwoods.in or message us on WhatsApp at +91 86107 69277."
+        },
+        {
+          "type": "callout",
+          "heading": "Questions about this policy?",
+          "text": "Email hello@zenwoods.in or message us on WhatsApp.",
+          "buttonLabel": "Chat on WhatsApp"
+        }
+      ]
+    }
+  ]
+}

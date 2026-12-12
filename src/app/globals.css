@@ -1,0 +1,204 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/typography.css";
+@import "../styles/motion.css";
+
+/*
+ * State variants that can also be forced from a wrapper, so /dev/components
+ * can show hover, pressed and focus side by side with the real classes:
+ * <span data-force="hover"><Button /></span>. No effect anywhere else.
+ */
+@custom-variant hover {
+  @media (hover: hover) {
+    &:hover {
+      @slot;
+    }
+  }
+  [data-force~="hover"] & {
+    @slot;
+  }
+}
+@custom-variant active {
+  &:active {
+    @slot;
+  }
+  [data-force~="active"] & {
+    @slot;
+  }
+}
+@custom-variant focus-visible {
+  &:focus-visible {
+    @slot;
+  }
+  [data-force~="focus"] & {
+    @slot;
+  }
+}
+@custom-variant focus {
+  &:focus {
+    @slot;
+  }
+  [data-force~="focus"] & {
+    @slot;
+  }
+}
+
+/*
+ * Map the Zenwoods tokens into the Tailwind theme.
+ * Default palettes, shadows and radii are removed so components can only use
+ * Zenwoods tokens: there is no `bg-red-500`, no `shadow-*`, no `rounded-lg`.
+ */
+@theme inline {
+  --color-*: initial;
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --text-shadow-*: initial;
+  --radius-*: initial;
+  --font-*: initial;
+  --breakpoint-*: initial;
+
+  /* Breakpoints: mobile-first. md = tablet (derived), lg = desktop design. */
+  --breakpoint-md: 48rem; /* 768 */
+  --breakpoint-lg: 64rem; /* 1024 */
+  --breakpoint-xl: 90rem; /* 1440 */
+
+  /* Fonts (next/font variables) */
+  --font-serif: var(--font-young-serif), Georgia, serif;
+  --font-sans: var(--font-kumbh-sans), system-ui, sans-serif;
+  --font-script: var(--font-pinyon-script), cursive;
+
+  /* Surface → bg-surface-page, bg-surface-inverse … */
+  --color-surface-page: var(--surface-page);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-alt: var(--surface-alt);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-surface-media: var(--surface-media);
+  --color-surface-accent: var(--surface-accent);
+  --color-surface-warm: var(--surface-warm);
+
+  /* Text → text-heading, text-body, text-muted … */
+  --color-heading: var(--text-heading);
+  --color-body: var(--text-body);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--text-accent);
+  --color-secondary: var(--text-secondary);
+  --color-inverse: var(--text-inverse);
+  --color-disabled: var(--text-disabled);
+
+  /* Action → bg-action-primary, hover:bg-action-primary-hover … */
+  --color-action-primary: var(--action-primary);
+  --color-action-primary-hover: var(--action-primary-hover);
+  --color-action-on-primary: var(--action-on-primary);
+  --color-action-secondary: var(--action-secondary);
+  --color-action-secondary-hover: var(--action-secondary-hover);
+  --color-action-disabled: var(--action-disabled);
+
+  /* Border → border-line, border-line-strong … */
+  --color-line: var(--border-default);
+  --color-line-strong: var(--border-strong);
+  --color-line-focus: var(--border-focus);
+  --color-line-inverse: var(--border-inverse);
+
+  /* Tint */
+  --color-tint-wine: var(--tint-wine);
+  --color-tint-terracotta: var(--tint-terracotta);
+  --color-tint-olive: var(--tint-olive);
+
+  /* Feedback */
+  --color-feedback-error: var(--feedback-error);
+  --color-feedback-success: var(--feedback-success);
+  --color-scrim: var(--scrim);
+
+  /* Radius → rounded-card, rounded-pill … (rounded-full for circles) */
+  --radius-none: var(--radius-none);
+  --radius-sm: var(--radius-sm);
+  --radius-card-sm: var(--radius-card-sm);
+  --radius-card: var(--radius-card);
+  --radius-pill: var(--radius-pill);
+
+  /* Easing → ease-out, ease-in-out */
+  --ease-out: var(--ease-out);
+  --ease-in-out: var(--ease-in-out);
+}
+
+/* Duration utilities from the motion tokens */
+@utility duration-fast {
+  transition-duration: var(--duration-fast);
+}
+@utility duration-base {
+  transition-duration: var(--duration-base);
+}
+@utility duration-slow {
+  transition-duration: var(--duration-slow);
+}
+@utility duration-reveal {
+  transition-duration: var(--duration-reveal);
+}
+
+/* Visible focus ring, keyboard only */
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* Minimum 44×44 hit area for small controls, without changing their look */
+@utility hit-area {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: max(100%, var(--hit-min));
+    height: max(100%, var(--hit-min));
+    transform: translate(-50%, -50%);
+  }
+}
+
+@layer base {
+  html {
+    background: var(--surface-page);
+    color: var(--text-body);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+  }
+  /* /dev/components: show the focus ring on forced-focus examples. */
+  [data-force~="focus"] :is(a, button, input, textarea) {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  ::selection {
+    background: var(--tint-terracotta);
+    color: var(--text-heading);
+  }
+  /* Lenis */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis:not(.lenis-autoToggle).lenis-stopped {
+    overflow: clip;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      scroll-behavior: auto !important;
+    }
+  }
+}

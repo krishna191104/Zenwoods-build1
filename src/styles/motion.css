@@ -1,0 +1,150 @@
+/*
+ * Motion primitives that run in CSS. All of them animate only transform and
+ * opacity (plus clip-path for the image unmask), and all are switched off
+ * with prefers-reduced-motion (simple fades and colour changes stay).
+ */
+
+@keyframes zw-rise {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes zw-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes zw-bump {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+/* ── Headline text reveal ───────────────────────────────
+   GSAP SplitText wraps each line in .zw-line-mask (overflow clip).
+   A little padding stops descenders being clipped by the mask. */
+.zw-line-mask {
+  display: block;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+[data-reveal-priority] .zw-line-mask {
+  overflow: clip;
+}
+[data-reveal-priority] .zw-line-inner {
+  display: block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal-priority] .zw-line-inner {
+    animation: zw-rise var(--duration-reveal) var(--ease-out) both;
+    animation-delay: calc(var(--i, 0) * var(--stagger-line));
+  }
+}
+
+/* ── Image reveal ─────────────────────────────────────── */
+[data-reveal-image][data-state="hidden"] {
+  opacity: 0;
+}
+[data-reveal-image][data-state="shown"] {
+  opacity: 1;
+  transition: opacity var(--duration-slow) var(--ease-out);
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal-image="fade"][data-state="hidden"] {
+    transform: translateY(24px);
+  }
+  [data-reveal-image="fade"][data-state="shown"] {
+    transform: translateY(0);
+    transition:
+      opacity var(--duration-reveal) var(--ease-out),
+      transform var(--duration-reveal) var(--ease-out);
+  }
+  [data-reveal-image="clip"][data-state="hidden"] {
+    opacity: 1;
+    clip-path: inset(100% 0 0 0);
+  }
+  [data-reveal-image="clip"][data-state="shown"] {
+    clip-path: inset(0 0 0 0);
+    transition: clip-path var(--duration-reveal) var(--ease-out);
+  }
+}
+
+/* ── Marquee ──────────────────────────────────────────── */
+.zw-marquee-track {
+  animation: zw-marquee var(--marquee-duration, 40s) linear infinite;
+}
+.zw-marquee:hover .zw-marquee-track,
+.zw-marquee:focus-within .zw-marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .zw-marquee-track {
+    animation: none;
+  }
+}
+
+/* ── Card hover: photo zooms to 1.04 inside its frame, title underlines ── */
+.zw-card-media img {
+  transition: transform var(--duration-slow) var(--ease-out);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .zw-card:hover .zw-card-media img,
+  [data-force~="hover"] .zw-card .zw-card-media img {
+    transform: scale(1.04);
+  }
+}
+.zw-card-title {
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.15em;
+  transition: text-decoration-color var(--duration-fast) var(--ease-out);
+}
+.zw-card:hover .zw-card-title,
+[data-force~="hover"] .zw-card .zw-card-title,
+.zw-card:focus-visible .zw-card-title,
+.zw-card:has(:focus-visible) .zw-card-title {
+  text-decoration-color: currentColor;
+}
+
+/* ── Bag bump ─────────────────────────────────────────── */
+@media (prefers-reduced-motion: no-preference) {
+  .zw-bump {
+    animation: zw-bump 300ms var(--ease-out);
+  }
+}
+
+/* ── Process cards: stick and stack ───────────────────── */
+@media (prefers-reduced-motion: no-preference) {
+  .zw-stack-card {
+    position: sticky;
+    top: calc(var(--stack-top, 120px) + var(--stack-i, 0) * var(--stack-step, 56px));
+  }
+}
+
+/* Header: slides down from above on every load and reload. */
+@keyframes zw-header-in {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .zw-header-enter {
+    animation: zw-header-in 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}

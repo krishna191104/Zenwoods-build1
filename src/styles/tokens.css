@@ -1,0 +1,123 @@
+/*
+ * Zenwoods design tokens.
+ *
+ * Source: Figma file vLDS3v5VhB6KCaXRAlJoLz, collections
+ * "zenwoods · primitives", "zenwoods · semantic" and "zenwoods · size".
+ * Primitive names follow the Figma code syntax (--zw-burgundy-*, --zw-walnut-*),
+ * which Figma displays as "wine" and "terracotta".
+ *
+ * Components never use primitives or hex values directly: they use the
+ * semantic variables below (or their Tailwind mappings in globals.css).
+ */
+
+:root {
+  /* ── Primitives · colour ─────────────────────────────── */
+  --zw-burgundy-50: #f6ecea; /* wine/50 */
+  --zw-burgundy-100: #ebd3cf; /* wine/100 */
+  --zw-burgundy-500: #561c1f; /* wine/500 */
+  --zw-burgundy-700: #451618; /* wine/700 */
+  --zw-burgundy-900: #3a1416; /* wine/900 */
+
+  --zw-walnut-100: #f3ddd0; /* terracotta/100 */
+  --zw-walnut-300: #d9967a; /* terracotta/300 */
+  --zw-walnut-500: #b4552e; /* terracotta/500 */
+  --zw-walnut-700: #8e3f1f; /* terracotta/700 */
+
+  --zw-olive-100: #e4e2cc;
+  --zw-olive-500: #74733f;
+  --zw-olive-700: #5c5b31;
+  /* Accessibility additions (not in Figma): terracotta/500 and olive/500 reach
+     only 4.4:1 with ivory text, under the WCAG AA 4.5:1 minimum for small text.
+     These are the same hues about 9% darker (4.6:1 or better on every ivory
+     surface). Used only where text sits on, or is drawn in, these colours. */
+  --zw-walnut-600: #a44d2a;
+  --zw-olive-600: #696839;
+
+  --zw-ivory-50: #fcf9f3;
+  --zw-ivory-100: #f8f2e8;
+  --zw-ivory-200: #efe6d6;
+  --zw-ivory-300: #dccfb2;
+
+  --zw-stone-400: #9c8c82;
+  --zw-stone-500: #6f5e58;
+  --zw-stone-700: #4e3a37;
+  --zw-stone-900: #3a1416;
+
+  /* ── Semantic · surface ──────────────────────────────── */
+  --surface-page: var(--zw-ivory-100);
+  --surface-raised: var(--zw-ivory-50);
+  --surface-alt: var(--zw-ivory-200);
+  --surface-inverse: var(--zw-burgundy-500);
+  --surface-media: var(--zw-ivory-300);
+  --surface-accent: var(--zw-olive-600);
+  --surface-warm: var(--zw-walnut-600);
+
+  /* ── Semantic · text ─────────────────────────────────── */
+  --text-heading: var(--zw-burgundy-500);
+  --text-body: var(--zw-stone-900);
+  --text-muted: var(--zw-stone-500);
+  --text-accent: var(--zw-walnut-600);
+  --text-secondary: var(--zw-olive-600);
+  --text-inverse: var(--zw-ivory-100);
+  --text-disabled: var(--zw-stone-400);
+
+  /* ── Semantic · action ───────────────────────────────── */
+  --action-primary: var(--zw-burgundy-500);
+  --action-primary-hover: var(--zw-burgundy-700);
+  --action-on-primary: var(--zw-ivory-100);
+  --action-secondary: var(--zw-walnut-600);
+  --action-secondary-hover: var(--zw-walnut-100);
+  --action-disabled: var(--zw-ivory-200);
+
+  /* ── Semantic · border ───────────────────────────────── */
+  --border-default: var(--zw-ivory-300);
+  --border-strong: var(--zw-burgundy-500);
+  --border-focus: var(--zw-walnut-500);
+  --border-inverse: var(--zw-ivory-100);
+
+  /* ── Semantic · tint ─────────────────────────────────── */
+  --tint-wine: var(--zw-burgundy-50);
+  --tint-terracotta: var(--zw-walnut-100);
+  --tint-olive: var(--zw-olive-100);
+
+  /* ── Semantic · feedback ─────────────────────────────── */
+  /* zenwoods · semantic "feedback/error" = terracotta/700. Note: the drawn error
+     states on board 05/01 use #BF2419 from another project's collection; we
+     follow the zenwoods token. See README → Open questions. */
+  --feedback-error: var(--zw-walnut-700);
+  /* No success token exists; the "added" state uses olive (surface/accent). */
+  --feedback-success: var(--zw-olive-600);
+  /* Scrim behind sheets and modals: text-heading at 45% (cookie + mobile sheets).
+     The desktop enquiry panel draws raw #1B1B1B at 50%; unified on this token. */
+  --scrim: rgb(27 27 27 / 0.5);
+
+  /* ── Size · spacing (zenwoods · size) ────────────────── */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* ── Size · radius ───────────────────────────────────── */
+  --radius-none: 0px; /* text buttons, square icon buttons */
+  --radius-sm: 2px;
+  --radius-card-sm: 12px; /* small cards (mobile product card, items) */
+  --radius-card: 16px; /* cards */
+  --radius-pill: 999px; /* chips, filter pills */
+
+  /* ── Motion ──────────────────────────────────────────── */
+  --duration-fast: 150ms; /* hover, colour */
+  --duration-base: 240ms; /* sheets, header, fades */
+  --duration-slow: 400ms; /* image zoom, reveals */
+  --duration-reveal: 700ms; /* headline text */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --stagger-line: 60ms;
+
+  /* ── Layout ──────────────────────────────────────────── */
+  --hit-min: 44px;
+}

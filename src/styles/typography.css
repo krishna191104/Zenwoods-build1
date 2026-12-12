@@ -1,0 +1,352 @@
+/*
+ * Zenwoods typography. Generated from the Figma text styles "Zenwoods/…",
+ * "Zenwoods/Mobile/…" and "Zenwoods/Tablet/…" (see scripts note in README).
+ *
+ * Each style is a utility (`type-h1`, `type-body`, …) that is mobile-first:
+ *   < 768px      Mobile style (390 design)
+ *   768–1023px   fluid: from the Tablet style (or Mobile, if none) at 768
+ *                to the desktop size at 1024
+ *   ≥ 1024px     Desktop style (1440 design)
+ * Fixed variants (`type-m-*`, `type-d-*`) ignore the viewport, for components
+ * that only exist at one size (e.g. the mobile menu drawer).
+ */
+
+:root {
+  /* Wordmark · Tablet/Wordmark · Mobile/Wordmark */
+  --fs-wordmark: 76px;
+  --lh-wordmark: 1;
+  /* Display (no mobile/tablet style: uses Mobile/H1 and Tablet/H1) */
+  --fs-display: 40px;
+  --lh-display: 1.08;
+  /* H1 · Tablet/H1 · Mobile/H1 */
+  --fs-h1: 40px;
+  --lh-h1: 1.08;
+  /* H2 · Tablet/H2 · Mobile/H2 */
+  --fs-h2: 32px;
+  --lh-h2: 1.12;
+  /* H3 · Tablet/H3 · Mobile/H3 */
+  --fs-h3: 24px;
+  --lh-h3: 1.2;
+  /* Title · Mobile/Title */
+  --fs-title: 18px;
+  --lh-title: 1.25;
+  /* Quote (no mobile style: 22px derived) */
+  --fs-quote: 20px;
+  --lh-quote: 1.4;
+  /* Numeral (no mobile style: 88px derived) */
+  --fs-numeral: 40px;
+  --lh-numeral: 1.08;
+  /* Script */
+  --fs-script: 26px;
+  --lh-script: normal;
+  /* Body */
+  --fs-body: 16px;
+  --lh-body: 1.6;
+  /* Body Small */
+  --fs-body-sm: 14px;
+  --lh-body-sm: 1.5;
+  /* Caption */
+  --fs-caption: 13px;
+  --lh-caption: 1.4;
+  /* Label */
+  --fs-label: 12px;
+  --lh-label: normal;
+  /* Button */
+  --fs-button: 12px;
+  --lh-button: normal;
+  /* Nav */
+  --fs-nav: 14px;
+  --lh-nav: normal;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fs-wordmark: calc(150px + 62 * (100vw - 768px) / 256);
+    --lh-wordmark: 1;
+    --fs-display: calc(52px + 44 * (100vw - 768px) / 256);
+    --lh-display: 1.06;
+    --fs-h1: calc(52px + 12 * (100vw - 768px) / 256);
+    --lh-h1: 1.06;
+    --fs-h2: calc(42px + 14 * (100vw - 768px) / 256);
+    --lh-h2: 1.1;
+    --fs-h3: calc(28px + 2 * (100vw - 768px) / 256);
+    --lh-h3: 1.2;
+    --fs-title: calc(18px + 6 * (100vw - 768px) / 256);
+    --lh-title: 1.25;
+    --fs-quote: calc(20px + 8 * (100vw - 768px) / 256);
+    --lh-quote: 1.4;
+    --fs-numeral: calc(40px + 110 * (100vw - 768px) / 256);
+    --lh-numeral: 1;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --fs-wordmark: 212px;
+    --lh-wordmark: 1;
+    --fs-display: 96px;
+    --lh-display: 1.05;
+    --fs-h1: 64px;
+    --lh-h1: 1.05;
+    --fs-h2: 56px;
+    --lh-h2: 1.05;
+    --fs-h3: 30px;
+    --lh-h3: 1.2;
+    --fs-title: 24px;
+    --lh-title: 1.25;
+    --fs-quote: 28px;
+    --lh-quote: 1.35;
+    --fs-numeral: 150px;
+    --lh-numeral: 0.9;
+  }
+}
+
+@utility type-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-wordmark);
+  line-height: var(--lh-wordmark);
+  letter-spacing: 0;
+}
+
+@utility type-m-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 76px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+@utility type-d-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 212px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+@utility type-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: -0.01em;
+}
+
+@utility type-m-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+@utility type-d-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+@utility type-h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+  letter-spacing: -0.01em;
+}
+
+@utility type-m-h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+@utility type-d-h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+@utility type-h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  letter-spacing: -0.01em;
+}
+
+@utility type-m-h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+@utility type-d-h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+@utility type-h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  letter-spacing: 0;
+}
+
+@utility type-m-h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+@utility type-d-h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+@utility type-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-title);
+  line-height: var(--lh-title);
+  letter-spacing: 0;
+}
+
+@utility type-m-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+@utility type-d-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+@utility type-quote {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-quote);
+  line-height: var(--lh-quote);
+  letter-spacing: 0;
+}
+
+@utility type-m-quote {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+@utility type-d-quote {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+@utility type-numeral {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-numeral);
+  line-height: var(--lh-numeral);
+  letter-spacing: -0.01em;
+}
+
+@utility type-m-numeral {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+@utility type-d-numeral {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+@utility type-script {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: var(--fs-script);
+  line-height: var(--lh-script);
+  letter-spacing: 0;
+}
+
+@utility type-body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: 0;
+}
+
+@utility type-body-sm {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-body-sm);
+  letter-spacing: 0;
+}
+
+@utility type-caption {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  letter-spacing: 0;
+}
+
+@utility type-label {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-label);
+  line-height: var(--lh-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@utility type-button {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-button);
+  line-height: var(--lh-button);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@utility type-nav {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-nav);
+  line-height: var(--lh-nav);
+  letter-spacing: 0;
+}

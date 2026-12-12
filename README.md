@@ -49,7 +49,9 @@ Without `NEXT_PUBLIC_SANITY_PROJECT_ID` the site reads the local seed
 3. `npx sanity login`, then `npm run seed:import` to load the 36 seed documents and their images.
 4. Open http://localhost:3000/studio.
 
-Content is cached with `"use cache"` and tagged `sanity`; a revalidation webhook arrives with the pages.
+Content is cached with `"use cache"` and tagged `sanity`. The webhook in
+[Launch checklist](#launch-checklist) refreshes pages as soon as you publish; without it, pages
+refresh within the hour.
 
 ---
 
@@ -127,22 +129,133 @@ desktop with a fine pointer only.
 
 ---
 
+## Launch checklist
+
+Work through these in order. Steps marked **(you)** need your accounts.
+
+1. **Push to GitHub (you).** With GitHub Desktop, as for every phase.
+2. **Import into Vercel (you).** vercel.com → Add New → Project → pick `Zenwoods-build1`.
+   Framework is detected as Next.js; keep the defaults.
+3. **Environment variables (you).** Vercel → Project → Settings → Environment Variables,
+   for Production (and Preview if you like):
+
+   | Name                             | Value                                                                                                       |
+   | -------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+   | `NEXT_PUBLIC_SANITY_PROJECT_ID`  | `e952z0ya`                                                                                                  |
+   | `NEXT_PUBLIC_SANITY_DATASET`     | `production`                                                                                                |
+   | `NEXT_PUBLIC_SANITY_API_VERSION` | `2026-12-01`                                                                                                |
+   | `NEXT_PUBLIC_WHATSAPP_NUMBER`    | `918610769277`                                                                                              |
+   | `NEXT_PUBLIC_SITE_URL`           | your domain, e.g. `https://zenwoods.in` (until the domain is connected, the `https://….vercel.app` address) |
+   | `NEXT_PUBLIC_GA_ID`              | your GA4 Measurement ID (`G-…`), when you have one                                                          |
+   | `SANITY_REVALIDATE_SECRET`       | any long random string (keep a copy for step 6)                                                             |
+
+   Redeploy after changing them (Deployments → ⋯ → Redeploy).
+
+4. **Domain (you).** Vercel → Project → Settings → Domains → add the domain, then add the DNS
+   records Vercel shows at your domain registrar. Add both `zenwoods.in` and `www.zenwoods.in`
+   and let Vercel redirect one to the other. Then set `NEXT_PUBLIC_SITE_URL` to it and redeploy.
+5. **Sanity CORS (you).** sanity.io/manage → project → API → CORS origins → add the live domain and
+   the `.vercel.app` address, with "Allow credentials", so `/studio` works on the live site.
+6. **Sanity webhook (you).** sanity.io/manage → API → Webhooks → Create:
+   URL `https://<your domain>/api/revalidate`, dataset `production`, trigger on create, update and
+   delete, HTTP method POST, Secret = the `SANITY_REVALIDATE_SECRET` value. Publishing in the Studio
+   then refreshes the site within seconds.
+7. **Google Analytics (you).** analytics.google.com → Admin → Create property → Web data stream for
+   your domain → copy the Measurement ID into `NEXT_PUBLIC_GA_ID`. It only loads after a visitor
+   accepts analytics cookies.
+8. **Google Search Console (you).** search.google.com/search-console → add the domain → verify with
+   the DNS record it gives you → Sitemaps → submit `sitemap.xml`.
+9. **Test on real phones (you).** iPhone Safari and an Android Chrome: menu, filters, product
+   options, "Enquire on WhatsApp" (it must open the WhatsApp app with the message filled in),
+   cookie bar, and a share of a product link in WhatsApp (the preview card should show).
+10. **Before you announce it:** replace the placeholder content listed below.
+
+### What the code does for search and sharing
+
+- `/sitemap.xml`: home, collections, every product, about, blogs and every post.
+- `/robots.txt`: open on the Vercel production deployment only. Preview deployments and local
+  runs answer "disallow" and every page carries `noindex`, so test copies never appear in Google.
+- Canonical links on every page, from `NEXT_PUBLIC_SITE_URL`.
+- Share images: each product and post gets a branded 1200×630 card (wine for products, olive for
+  posts, from the templates in `public/og`), drawn by `src/lib/og.tsx` with the brand fonts in
+  `assets/fonts`. Other pages use `public/og-default.jpg`.
+- Structured data: Organization and WebSite (home), Product and BreadcrumbList (products),
+  BlogPosting and BreadcrumbList (posts), FAQPage wherever FAQs are shown. Product pages have no
+  price, so Google won't show product rich results; that is expected for made-to-order pieces.
+
+### Lighthouse (local production build, phase 5)
+
+| Page         | Mobile perf | Desktop perf | Accessibility | Best practices | SEO |
+| ------------ | ----------- | ------------ | ------------- | -------------- | --- |
+| Home         | 86          | 100          | 100           | 96             | 100 |
+| Collections  | 92          | –            | 100           | 96             | 100 |
+| Arlo product | 91          | 100          | 100           | 96             | 100 |
+| About        | 87          | 100          | 100           | 96             | 100 |
+| Blogs        | 91          | –            | 100           | 96             | 100 |
+| Blog post    | 95          | –            | 100           | 96             | 100 |
+
+Mobile is Lighthouse's slow-4G phone simulation. Best practices loses 4 points on every page
+because the Cookie Policy link (cookie bar and footer) points to a page that isn't built yet.
+Real-visitor numbers: turn on Vercel → Speed Insights after launch.
+
+**Colour contrast:** terracotta and olive text/backgrounds were 4.4:1 against ivory, just under
+the 4.5:1 minimum. Two slightly darker shades were added (`--zw-walnut-600` `#a44d2a`,
+`--zw-olive-600` `#696839`, see `src/styles/tokens.css`) and used for accent text and the olive
+and terracotta panels. The Figma colours are unchanged; to go back, point the semantic tokens at
+the `-500` shades again.
+
+## WhatsApp number
+
+`+91 86107 69277` (`918610769277`): set in siteSettings in Sanity, with `NEXT_PUBLIC_WHATSAPP_NUMBER` and the code fallback as backups.
+
+## Product data still to add
+
+Only the Arlo sofa has full product data in the design (options, specs, detail photos,
+pairs-with, FAQs). The other 11 product pages show their card photo, a note asking the visitor
+to describe what they need, and fall back to related pieces and the general FAQs. Add their
+size/fabric/finish options, specs, gallery and detail photos in Sanity. The Wood finish and
+Width filters only match pieces that have finish options and sized dimensions.
+
+## Blogs, About and 404 (phase 4)
+
+- **Only one post has an article.** "How to measure your room for a custom sofa" has its full body,
+  key takeaways, FAQs and "Pieces mentioned". The other 6 posts show their excerpt as the lede and a
+  WhatsApp box until their body is written in Sanity.
+- **Related posts** ("More from our blogs") use the editor's picks from the seed, then fill up from the
+  same category and the newest posts. Sanity has no related-posts field yet, so it fills automatically there.
+- **Tags** on the post page come from the seed; in Sanity they fall back to the post's category.
+- **Rich text:** bold, italics and links in a Sanity post body are shown as plain text for now (the
+  designs only use plain paragraphs).
+- **"Load more articles"** appears only when a topic has more than 6 posts, so it is hidden with the
+  current 6.
+- **About page photos** are the Figma originals (workshop cover, step 3, "Then"); steps 1, 2 and 4
+  and "Now" reuse process and blog photos. Swap in real workshop and customer photos
+  in `src/lib/content/about.ts`. The story paragraphs are shown at every size (Figma shows them on
+  mobile only).
+- **About and Blogs listing copy** is fixed in code (`src/lib/content/about.ts`, `content.json` → `blog`),
+  not in Sanity yet.
+- **404 status for missing posts and products:** an unknown `/blogs/…` or `/collections/…` slug shows the
+  404 page with `noindex`, but the HTTP status is 200 because the page streams (a Next.js
+  Cache Components behaviour). Unknown top-level URLs return a real 404.
+
 ## Sample content to replace before launch
 
 These come from the design and are placeholders:
 
-- **WhatsApp / phone:** `+91 98765 43210` (`919876543210`): siteSettings and `NEXT_PUBLIC_WHATSAPP_NUMBER`.
 - **Email:** `hello@zenwoods.in`.
 - **Lead time:** "6–8 weeks" (product specs, process card 04).
-- **Legal pages:** Privacy, Terms and Cookie Policy are template copy marked
-  "Replace with text reviewed by your legal adviser before launch."
 - **Drafted for the seed (not in Figma):** answers to 4 general FAQs and 2 post FAQs (marked
   `answerDraft` in `content.json`), and publish dates for 3 posts (`dateSample`).
-- **Footer wordmark photos:** the 8 letter photos couldn't be exported from Figma. Product close-ups
-  stand in until `public/images/wordmark/{z,e,n,w,o,o2,d,s}.jpg` are added (they're picked up automatically).
-- **Arlo gallery 3–5:** hidden layers in Figma; not exported.
 - **Only Arlo has options** (sizes, fabrics, finishes, specs). The other 11 products have a name,
   short line and photo only.
-- **One testimonial** (the slider design shows "01 / 04").
+- **Testimonials 2–5 are dummies** (Karthik S., Meera & Rohan, Farah K., Vikram P.). Their room
+  photos and avatars were generated with Figma AI and are on the Figma page "Generated · Testimonials".
+  Replace them with real reviews and photos before launch.
 - **GA4:** set `NEXT_PUBLIC_GA_ID`.
 - **Email copy of an enquiry:** `/api/enquiry` accepts and discards; wire an email provider later.
+- **Legal pages are not built.** The footer links (Privacy Policy, Terms of Service, Cookie Policy)
+  and the cookie bar's "Cookie Policy" link lead to the 404 page. Their template text is in
+  `content.json` → `legalPages`; they need text reviewed by a legal adviser before launch.
+- **Photo sizes.** The seed photos are the original source images from Figma (960–1536px on the
+  long side, JPEG quality 82). Figma can't add detail beyond its originals: a 4× export only
+  upscales them. For sharper photos on large screens, upload full-size photos (2000px+) in Sanity.
